@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Contact details and table reservations for Aetheria, a twelve-seat restaurant in Solander Fjord, Norway.">
+  <title>Book a table · Aetheria</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231c1a17'/%3E%3Ctext x='16' y='24' font-size='22' text-anchor='middle' fill='%23efe9dd' font-family='Georgia,serif'%3EA%3C/text%3E%3C/svg%3E">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="index.html">
+        <svg class="brand-logo" viewBox="0 0 48 48" width="38" height="38" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3" opacity="0.6" />
+          <polygon points="24,6 42,24 24,42 6,24" stroke="currentColor" stroke-width="1.5" />
+          <circle cx="24" cy="24" r="3.5" fill="currentColor" />
+          <line x1="24" y1="2" x2="24" y2="46" stroke="currentColor" stroke-width="1" opacity="0.45" />
+          <line x1="2" y1="24" x2="46" y2="24" stroke="currentColor" stroke-width="1" opacity="0.45" />
+        </svg>
+        <span>Aetheria<small>Atelier Gastronomique</small></span>
+      </a>
+      <button class="menu-btn" id="nav-icon" type="button" aria-expanded="false" aria-controls="primary-navigation"
+        aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="primary-navigation" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="team.html">Team</a>
+        <a href="menu.html">Menus</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="btn ghost reserve" href="contact.html">Book a table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <img class="hero-bg" src="assets/img/hero_architecture.jpg" alt="">
+      <div class="container">
+        <p class="kicker">Contact</p>
+        <h1>Book a table</h1>
+        <p class="lead">We seat twelve guests at a time. Bookings open thirty days ahead at midnight, Central European
+          Time.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+
+        <div class="info">
+          <h2>Finding us</h2>
+          <dl>
+            <div>
+              <dt>Address</dt>
+              <dd>
+                <address>442 Cliffside Promenade, Solander Fjord<br>N-8300 Svolv&aelig;r, Norway<br>68&deg;14&prime;N
+                  14&deg;34&prime;E</address>
+              </dd>
+            </div>
+            <div>
+              <dt>Contact</dt>
+              <dd><a href="mailto:concierge@aetheria-restaurant.com">concierge@aetheria-restaurant.com</a><br><a
+                  href="tel:+4776019400">+47 76 01 94 00</a></dd>
+            </div>
+            <div>
+              <dt>Opening hours</dt>
+              <dd>Wednesday to Sunday<br>First seating 18:30, second seating 21:00<br>Closed Monday and Tuesday</dd>
+            </div>
+            <div>
+              <dt>Getting here</dt>
+              <dd>There is valet parking at the door. The ferry terminal is twelve minutes away, and we send helipad
+                coordinates with a confirmed booking.</dd>
+            </div>
+            <div>
+              <dt>Dress code</dt>
+              <dd>Smart, no sportswear. Please don&rsquo;t use flash in the dining room.</dd>
+            </div>
+          </dl>
+          <p class="status">Tonight is fully booked. We are taking bookings from December to February.</p>
+        </div>
+
+        <div class="booking">
+          <div class="banner">
+            <img src="assets/img/bento_interior.jpg" alt="">
+            <div>
+              <p class="kicker">Twelve seats &middot; two seatings</p>
+              <h2>Request a table</h2>
+            </div>
+          </div>
+          <ul class="perks">
+            <li>We reply within 24 hours</li>
+            <li>Free cancellation up to 48 hours before</li>
+            <li>Tables open 30 days ahead</li>
+          </ul>
+
+          <form action="contact.html#thanks" method="get">
+
+            <fieldset>
+              <legend><span class="step">01</span> When</legend>
+              <div class="row">
+                <div class="field">
+                  <label for="guests">Guests *</label>
+                  <select id="guests" name="guests" required>
+                    <option value="" disabled selected>Choose</option>
+                    <option value="1">1 guest</option>
+                    <option value="2">2 guests</option>
+                    <option value="3">3 guests</option>
+                    <option value="4">4 guests</option>
+                    <option value="5">5 guests</option>
+                    <option value="6">6 guests</option>
+                  </select>
+                  <p class="error">This field is required.</p>
+                </div>
+                <div class="field">
+                  <label for="date">Date (Wed&ndash;Sun) *</label>
+                  <input type="date" id="date" name="date" min="2026-12-01" max="2027-04-30" required>
+                  <p class="error">Pick a date between 1 Dec 2026 and 30 Apr 2027.</p>
+                </div>
+              </div>
+              <div class="row">
+                <div class="field">
+                  <label for="timeslot">Seating *</label>
+                  <select id="timeslot" name="timeslot" required>
+                    <option value="" disabled selected>Choose</option>
+                    <option value="18:30">18:30 (sunset)</option>
+                    <option value="21:00">21:00 (late)</option>
+                  </select>
+                  <p class="error">This field is required.</p>
+                </div>
+                <div class="field">
+                  <label for="zone">Where in the room *</label>
+                  <select id="zone" name="zone" required>
+                    <option value="" disabled selected>Choose</option>
+                    <option value="glasshouse">Glass dining room</option>
+                    <option value="counter">Hearth counter</option>
+                    <option value="vault">Cellar table</option>
+                  </select>
+                  <p class="error">This field is required.</p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend><span class="step">02</span> What</legend>
+
+              <div class="field">
+                <label for="menu">Menu *</label>
+                <select id="menu" name="menu" required>
+                  <option value="" disabled selected>Choose</option>
+                  <option value="terrestrial">Terrestrial Reverie (&euro;285)</option>
+                  <option value="abyssal">Abyssal Symphony (&euro;310)</option>
+                  <option value="undecided">Not sure yet</option>
+                </select>
+                <p class="error">This field is required.</p>
+              </div>
+              <div class="row">
+                <div class="field">
+                  <label for="pairing">Drinks</label>
+                  <select id="pairing" name="pairing">
+                    <option value="none">No pairing</option>
+                    <option value="wine">Wine pairing</option>
+                    <option value="rare">Rare bottles from the cellar</option>
+                    <option value="zero">Non-alcoholic pairing</option>
+                  </select>
+                  <p class="error" aria-hidden="true"></p>
+                </div>
+                <div class="field">
+                  <label for="notes">Allergies or anything we should know</label>
+                  <textarea id="notes" name="notes" rows="2"></textarea>
+                  <p class="error" aria-hidden="true"></p>
+                </div>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend><span class="step">03</span> Who</legend>
+              <div class="row">
+                <div class="field">
+                  <label for="fullname">Full name *</label>
+                  <input type="text" id="fullname" name="fullname" autocomplete="name" required>
+                  <p class="error">This field is required.</p>
+                </div>
+                <div class="field">
+                  <label for="email">Email *</label>
+                  <input type="email" id="email" name="email" autocomplete="email" required>
+                  <p class="error">Enter a valid email address.</p>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="phone">Phone *</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+47 76 01 94 00"
+                  pattern="[0-9 +]{7,20}" required>
+                <p class="error">Use only digits, spaces and +.</p>
+              </div>
+            </fieldset>
+
+            <div class="field check">
+              <input type="checkbox" id="terms" name="terms" required>
+              <label for="terms">I understand that bookings can be cancelled free of charge up to 48 hours before.
+                *</label>
+              <p class="error">Please accept the policy to continue.</p>
+            </div>
+
+            <button type="submit" class="btn full submit">Send booking request</button>
+            <p class="small">Fields marked * are required. This is a university project: nothing is booked.</p>
+          </form>
+
+          <div class="thanks" id="thanks" tabindex="-1">
+            <p class="tick" aria-hidden="true">&#10003;</p>
+            <h2>Request received</h2>
+            <p>Thank you. We will write to you by email within 24 hours to confirm your table.</p>
+            <a class="btn ghost" href="contact.html">Make another request</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot-grid">
+      <div>
+        <p class="wordmark">
+          <svg class="brand-logo" viewBox="0 0 48 48" width="36" height="36" fill="none" aria-hidden="true">
+            <circle cx="24" cy="24" r="23" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3" opacity="0.6" />
+            <polygon points="24,6 42,24 24,42 6,24" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="24" cy="24" r="3.5" fill="currentColor" />
+            <line x1="24" y1="2" x2="24" y2="46" stroke="currentColor" stroke-width="1" opacity="0.45" />
+            <line x1="2" y1="24" x2="46" y2="24" stroke="currentColor" stroke-width="1" opacity="0.45" />
+          </svg>
+          <span>Aetheria</span>
+        </p>
+        <p>442 Cliffside Promenade, Solander Fjord<br>N-8300 Svolvær, Norway</p>
+      </div>
+      <div>
+        <h2>Open</h2>
+        <p>Wednesday to Sunday<br>Seatings at 18:30 and 21:00<br>Closed Monday and Tuesday</p>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="menu.html">Menus</a></li>
+          <li><a href="menu.html#signatures">Signature dishes</a></li>
+          <li><a href="contact.html">Book a table</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container legal">
+      <p>&copy; 2026 Aetheria. A fictional restaurant.</p>
+      <p>Made with love for Mode</p>
+    </div>
+  </footer>
+</body>
+
+</html>

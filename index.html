@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Aetheria is a twelve-seat restaurant on the cliffs of Solander Fjord, Norway. Wood-fire cooking, a granite cellar and two tasting menus.">
+  <title>Aetheria · Restaurant in Solander Fjord, Norway</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%231c1a17'/%3E%3Ctext x='16' y='24' font-size='22' text-anchor='middle' fill='%23efe9dd' font-family='Georgia,serif'%3EA%3C/text%3E%3C/svg%3E">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container bar">
+      <a class="brand" href="index.html">
+        <svg class="brand-logo" viewBox="0 0 48 48" width="38" height="38" fill="none" aria-hidden="true">
+          <circle cx="24" cy="24" r="23" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3" opacity="0.6" />
+          <polygon points="24,6 42,24 24,42 6,24" stroke="currentColor" stroke-width="1.5" />
+          <circle cx="24" cy="24" r="3.5" fill="currentColor" />
+          <line x1="24" y1="2" x2="24" y2="46" stroke="currentColor" stroke-width="1" opacity="0.45" />
+          <line x1="2" y1="24" x2="46" y2="24" stroke="currentColor" stroke-width="1" opacity="0.45" />
+        </svg>
+        <span>Aetheria<small>Atelier Gastronomique</small></span>
+      </a>
+      <button class="menu-btn" id="nav-icon" type="button" aria-expanded="false" aria-controls="primary-navigation"
+        aria-label="Open menu"><span></span><span></span><span></span></button>
+      <nav class="nav" id="primary-navigation" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="team.html">Team</a>
+        <a href="menu.html">Menus</a>
+        <a href="contact.html">Contact</a>
+        <a class="btn ghost reserve" href="contact.html">Book a table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <img class="hero-bg" src="assets/img/hero_ambient_table.jpg"
+        alt="The candlelit dining room at Aetheria, with the coastal cliffs outside" fetchpriority="high">
+      <div class="container hero-content">
+        <h1>Cooking over birch fire at the edge of a fjord</h1>
+        <p class="lead">Aetheria is a twelve-seat restaurant on the cliffs of Solander Fjord, in northern Norway.
+          Everything hot is cooked on wood, and most of what ends up on the plate was picked, caught or dug up near the
+          kitchen.</p>
+        <div class="actions">
+          <a class="btn" href="contact.html">Book a table</a>
+          <a class="btn ghost" href="menu.html">See the menus</a>
+        </div>
+        <p class="facts">Wednesday to Sunday &middot; Seatings at 18:30 and 21:00 &middot; Three Michelin stars</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="essence">
+      <div class="container story">
+        <div class="story-head">
+          <h2>How it started</h2>
+        </div>
+
+        <div class="story-body">
+          <p>Alistair Vance and H&eacute;l&egrave;ne Mercier opened Aetheria in 2019, after years of working in
+            restaurants in Paris, Kyoto and Copenhagen. They wanted something small, with no gas in the kitchen and a
+            cellar they could look after themselves.</p>
+          <blockquote>
+            &ldquo;We don&rsquo;t want to hide what this place tastes like. Smoke, salt, lichen, whatever the week gives
+            us.&rdquo;
+            <cite>Alistair Vance, chef patron</cite>
+          </blockquote>
+          <p>The site they found was a bare shelf of granite above the North Sea. The dining room is a glass box
+            designed by the architect Sigurd Nyg&aring;rd, hanging out over the rocks forty metres above the water. In
+            winter you eat with the aurora on one side and the fire on the other.</p>
+        </div>
+
+        <figure class="story-fig">
+          <img src="assets/img/hero_architecture.jpg"
+            alt="The glass dining room of Aetheria lit up on a cliff at twilight" loading="lazy">
+          <figcaption>The dining room from the shore path, designed by Sigurd Nyg&aring;rd.</figcaption>
+        </figure>
+
+        <div class="story-notes">
+          <div>
+            <h3>Wood only</h3>
+            <p>Applewood, birch and peat. No gas and no induction anywhere in the kitchen.</p>
+          </div>
+          <div>
+            <h3>Picked that morning</h3>
+            <p>Seaweed, juniper, sea rocket and pine shoots from the shore below the restaurant.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="house">
+      <div class="container">
+        <div class="section-head">
+          <h2>Around the house</h2>
+          <p>Five things worth knowing before you come.</p>
+        </div>
+
+        <div class="house-grid">
+          <article class="tile hearth">
+            <img src="assets/img/signature_hero_dish.jpg"
+              alt="Langoustine tail smoked over birch embers on a charcoal plate" loading="lazy">
+            <div class="tile-text">
+              <h3>One hearth, nine kinds of wood</h3>
+              <p>Langoustine, squab and even the bread go through the same fire. We switch between birch, applewood and
+                peat depending on the dish.</p>
+              <p class="data">750&deg;C coals &middot; birch cured for three years</p>
+            </div>
+          </article>
+
+          <article class="tile cellar">
+            <img src="assets/img/bento_cellar.jpg" alt="Stone wine cellar with racks of bottles" loading="lazy">
+            <div class="tile-text">
+              <h3><span class="num">4,200</span>bottles under the rock</h3>
+              <p>The cellar is cut into the granite below sea level and stays at 11&deg;C without any cooling.
+                H&eacute;l&egrave;ne buys mostly from small biodynamic growers, plus a few very old bottles.</p>
+            </div>
+          </article>
+
+          <article class="tile forage">
+            <img src="assets/img/bento_foraging.jpg"
+              alt="Sea buckthorn berries, wild herbs and pine shoots, freshly picked" loading="lazy">
+            <div class="tile-text">
+              <h3>The morning walk</h3>
+              <p>Someone from the kitchen walks the shore at six. Sea rocket, oyster leaf, red kelp: what they bring
+                back decides the first courses.</p>
+            </div>
+          </article>
+
+          <article class="tile stars">
+            <p class="big" aria-hidden="true">&#9733;&#9733;&#9733;</p>
+            <h3>Three Michelin stars</h3>
+            <p>Guide Michelin, 2026. Still only twelve seats.</p>
+          </article>
+
+          <article class="tile counter">
+            <img src="assets/img/atmosphere_dining.jpg" alt="The chef's counter in front of the open hearth"
+              loading="lazy">
+            <div class="tile-text">
+              <h3>The counter</h3>
+              <p>All twelve seats face the hearth, so you can watch the cooks. There is no music. The room is quiet
+                enough to hear the fire and, on rough nights, the sea.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Before you book</h2>
+        </div>
+        <nav class="index-list" aria-label="Site sections">
+          <a href="menu.html">
+            <span class="n">01</span>
+            <span><span class="t">Menus</span><span class="d">Two seven-course tasting menus and the five dishes we are
+                known for.</span></span>
+            <span class="go">Read more &rarr;</span>
+          </a>
+          <a href="team.html">
+            <span class="n">02</span>
+            <span><span class="t">Team</span><span class="d">Who cooks, who pours the wine and who looks after the
+                room.</span></span>
+            <span class="go">Read more &rarr;</span>
+          </a>
+          <a href="contact.html">
+            <span class="n">03</span>
+            <span><span class="t">Book a table</span><span class="d">Twelve seats per seating. Tables open thirty days
+                ahead.</span></span>
+            <span class="go">Reserve &rarr;</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container foot-grid">
+      <div>
+        <p class="wordmark">
+          <svg class="brand-logo" viewBox="0 0 48 48" width="36" height="36" fill="none" aria-hidden="true">
+            <circle cx="24" cy="24" r="23" stroke="currentColor" stroke-width="1.2" stroke-dasharray="2 3" opacity="0.6" />
+            <polygon points="24,6 42,24 24,42 6,24" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="24" cy="24" r="3.5" fill="currentColor" />
+            <line x1="24" y1="2" x2="24" y2="46" stroke="currentColor" stroke-width="1" opacity="0.45" />
+            <line x1="2" y1="24" x2="46" y2="24" stroke="currentColor" stroke-width="1" opacity="0.45" />
+          </svg>
+          <span>Aetheria</span>
+        </p>
+        <p>442 Cliffside Promenade, Solander Fjord<br>N-8300 Svolvær, Norway</p>
+      </div>
+      <div>
+        <h2>Open</h2>
+        <p>Wednesday to Sunday<br>Seatings at 18:30 and 21:00<br>Closed Monday and Tuesday</p>
+      </div>
+      <div>
+        <h2>Pages</h2>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="menu.html">Menus</a></li>
+          <li><a href="menu.html#signatures">Signature dishes</a></li>
+          <li><a href="contact.html">Book a table</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container legal">
+      <p>&copy; 2026 Aetheria. A fictional restaurant.</p>
+      <p>Made with love for Mode</p>
+    </div>
+  </footer>
+</body>
+
+</html>
