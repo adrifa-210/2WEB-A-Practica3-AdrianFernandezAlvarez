@@ -1234,6 +1234,21 @@ a {
     background: var(--paper-dark);
     font-size: 1.05rem;
   }
+
+  .map {
+    margin-top: 1.5rem;
+
+    iframe {
+      display: block;
+      width: 100%;
+      height: 16rem;
+      border: 0;
+
+      @media (min-width: 961px) {
+        height: 36.5rem;
+      }
+    }
+  }
 }
 
 /* booking form */
